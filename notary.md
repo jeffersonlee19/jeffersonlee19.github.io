@@ -4,6 +4,4 @@ title: Notary
 permalink: /notary/
 ---
 
-# Notary
-
 Texas Notary Public Services.
