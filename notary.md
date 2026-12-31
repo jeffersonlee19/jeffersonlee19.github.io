@@ -1,7 +1,7 @@
 ---
 layout: page
 title: Notary
-permalink: /notary/
+permalink: /briarnotaryservices/
 ---
-
-Texas Notary Public Services.
+Briar Notary Services
+Notary Public, State of Texas
