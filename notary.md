@@ -1,6 +1,6 @@
 ---
 layout: page
-title: Notary
+title: Briar Notary Services
 permalink: /briarnotaryservices/
 ---
 Briar Notary Services
