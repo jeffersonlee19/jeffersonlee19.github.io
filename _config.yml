@@ -87,15 +87,7 @@ url-pretty: "jefferleeson.com"  # eg. "deanattali.com/beautiful-jekyll"
 #gtag: ""
 
 # Fill in your Google Analytics ID to track your website using GA
-<!-- Google Analytics 4 -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-HBJLWQ1359"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-
-  gtag('config', 'G-HBJLWQ1359');
-</script>
+google_analytics: "G-HBJLWQ1359"
 
 # Google Tag Manager ID
 #gtm: ""
