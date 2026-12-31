@@ -9,9 +9,9 @@ layout: null
 body {
   font-family: 'Lora', 'Times New Roman', serif;
   font-size: 18px;
-  color: #404040;
+  color: #494940;
   position: relative;
-  background-color: {{ site.page-col }};
+  background-color: #EAE6DA;
   {% if site.page-img %}
   background-image: url({{ site.page-img | relative_url }});
   background-attachment: fixed;
@@ -325,7 +325,7 @@ footer .theme-by {
 
 .post-preview a {
   text-decoration: none;
-  color: #404040;
+  color: #494940;
 }
 
 .post-preview a:focus,
@@ -598,7 +598,7 @@ footer .theme-by {
   padding: 10px 5px;
   background-color: #FFF;
   border-radius: 0;
-  color: #404040;
+  color: #494940;
 }
 @media only screen and (min-width: 768px) {
   .pager li a {
