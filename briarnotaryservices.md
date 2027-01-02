@@ -47,7 +47,6 @@ Need a document notarized? Get in touch to arrange an appointment.
 **Briar Notary Services**  
 Notary Public, State of Texas  
 Commission No. 135579790
-Houston, Texas
 
 [Email Us](mailto:mail@jefferleeson.com)
 ---
