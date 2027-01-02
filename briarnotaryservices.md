@@ -18,15 +18,21 @@ Professional and convenient notary services for personal, business, and real est
 ## Pricing
 
 **Texas Notary Fees**
-- Acknowledgment: $10
-- Each additional signature: $1
-- Oath or affirmation: $10
-- Other notarial acts: Per Texas fee schedule
 
-**Mobile Notary**
-- Local travel (within 10 miles of Memorial City): $25
-- Extended travel: Custom quote
-- Evenings & weekends: No additional charge
+| Service | Fee |
+|:---|---:|
+| Acknowledgment | $10 |
+| Each additional signature | $1 |
+| Oath or affirmation | $10 |
+| Other notarial acts | Per Texas fee schedule |
+
+**Mobile Notary Fees**
+
+| Service | Fee |
+|:---|---:|
+| Local travel (within 10 miles of Memorial City) | $25 |
+| Extended travel | Custom quote |
+| Evenings & weekends | No additional charge |
 
 All fees are disclosed before scheduling.
 
@@ -42,15 +48,12 @@ Appointments outside the local service area are available upon request.
 
 Need a document notarized? Get in touch to arrange an appointment.
 
----
-
 **Briar Notary Services**  
 Notary Public, State of Texas  
 Commission No. 135579790
 
 [Email Us](mailto:mail@jefferleeson.com)
+
 ---
 
 *Notarial services provided by a commissioned Texas Notary Public. Not legal advice.*
-
-*Notary Public, State of Texas*
