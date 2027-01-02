@@ -42,11 +42,14 @@ Appointments outside the local service area are available upon request.
 
 Need a document notarized? Get in touch to arrange an appointment.
 
+---
+
 **Briar Notary Services**  
+Notary Public, State of Texas  
+Commission No. 135579790
 Houston, Texas
 
 [Email Us](mailto:mail@jefferleeson.com)
-
 ---
 
 *Notarial services provided by a commissioned Texas Notary Public. Not legal advice.*
