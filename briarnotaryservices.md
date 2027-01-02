@@ -18,8 +18,33 @@ Briar Notary Services provides convenient and reliable notarization for personal
 - Business & Personal Documents
 - Oaths & Affirmations
 
-### Service Area
-Proudly serving Memorial, Memorial City, Spring Branch, Westchase, Energy Corridor, and surrounding Houston communities.
+## Pricing
+
+**Texas Notary Fees**
+- Acknowledgment – First signature: $10
+- Each additional signature: $1
+- Oath or affirmation: $10
+- Other notarial acts: Per Texas fee schedule
+
+**Mobile Notary**
+- Local travel (within 10 miles of Memorial City): $25
+- Extended travel: Custom quote
+- Evening & weekend appointments: No additional charge
+
+All travel fees are disclosed and agreed upon before scheduling.
+
+## Mobile Service Area
+
+Based near Memorial City, serving:
+- Memorial
+- Memorial City
+- Spring Branch
+- Briar Forest
+- Westchase
+- Energy Corridor
+- Surrounding Houston communities
+
+Appointments outside the local service area are available by request.
 
 ### Schedule an Appointment
 
