@@ -12,11 +12,22 @@ Professional and convenient notary services for personal, business, and real est
 
 ## Services
 
-| | |
-|:---|:---|
-| Acknowledgments | Affidavits & Jurats |
-| Powers of Attorney | Real Estate Documents |
-| Business & Personal Documents | Oaths & Affirmations |
+<table style="width:100%; border-collapse:collapse; color:#494940; margin-bottom:25px;">
+<tbody>
+<tr style="background-color:#526657; color:#F3F0E8;">
+<td style="padding:12px 15px; border-right:1px solid #D8D0BF;">Acknowledgments</td>
+<td style="padding:12px 15px;">Affidavits & Jurats</td>
+</tr>
+<tr style="background-color:#EAE6DA;">
+<td style="padding:12px 15px; border-top:1px solid #D8D0BF; border-right:1px solid #D8D0BF;">Powers of Attorney</td>
+<td style="padding:12px 15px; border-top:1px solid #D8D0BF;">Real Estate Documents</td>
+</tr>
+<tr style="background-color:#F3F0E8;">
+<td style="padding:12px 15px; border-top:1px solid #D8D0BF; border-right:1px solid #D8D0BF;">Business & Personal Documents</td>
+<td style="padding:12px 15px; border-top:1px solid #D8D0BF;">Oaths & Affirmations</td>
+</tr>
+</tbody>
+</table>
 
 ## Pricing
 
